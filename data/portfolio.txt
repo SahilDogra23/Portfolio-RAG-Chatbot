@@ -1,0 +1,61 @@
+SAHIL DOGRA - DATA SCIENTIST & ML ENGINEER
+==========================================
+
+CONTACT
+Email: sahil.dogra01@gmail.com
+LinkedIn: linkedin.com/in/sahildogra23
+GitHub: github.com/SahilDogra23
+Location: West Orange, NJ (Targeting NYC roles & remote)
+
+SUMMARY
+Data Scientist and ML Engineer with expertise in end-to-end machine learning systems. 
+Experienced in building production-ready ML applications with FastAPI, Streamlit, and Docker.
+Targeting data science and ML engineering roles in NYC or remote.
+
+SKILLS
+Programming: Python, SQL
+ML/DL: Scikit-learn, TensorFlow, Keras, Neural Networks
+MLOps: FastAPI, Docker, Docker Hub, Streamlit, Git, GitHub
+Cloud: Render, Streamlit Cloud
+Data: Pandas, NumPy, Matplotlib, Seaborn
+NLP: TF-IDF, Cosine Similarity, Text Processing
+
+PROJECTS
+
+1. Heart Disease Prediction MLOps
+- Built end-to-end ML system predicting heart disease from clinical features
+- Achieved 82% accuracy and 85% recall using Random Forest
+- Deployed FastAPI REST API on Render and Streamlit frontend on Streamlit Cloud
+- Containerized with Docker and pushed to Docker Hub
+- GitHub: github.com/SahilDogra23/Heart-Disease-Prediction-MLOps
+- Live App: heart-disease-prediction-bekd7nprm3xyizjtd2twp2.streamlit.app
+
+2. House Price Prediction MLOps
+- Built regression model predicting California house prices
+- Achieved 83% R² using Random Forest with feature engineering
+- Applied log transformation to fix skewed target distribution
+- Deployed FastAPI + Streamlit with Docker containerization
+- GitHub: github.com/SahilDogra23/House-Price-Prediction-MLOps
+- Live App: house-price-prediction-mlops-eleqsctggryvmy9hqyjevp.streamlit.app
+
+3. Bank Customer Churn Prediction MLOps
+- Built Neural Network (MLP) predicting bank customer churn
+- Achieved 85% accuracy on 10,000 customer records
+- Key insight: German customers churn at 2x the rate of other regions
+- Deployed FastAPI + Streamlit with Docker containerization
+- GitHub: github.com/SahilDogra23/Bank-Churn-Prediction-MLOps
+
+4. Resume Screener NLP
+- Built AI-powered resume screener using TF-IDF and Cosine Similarity
+- Matches resumes against job descriptions and identifies missing skills
+- Built with scikit-learn and Streamlit
+- Live App: resume-screener-nlp-nvwawvu9cn4ilkz9uqshl5.streamlit.app
+
+EDUCATION
+MS/BS in relevant field
+Completing Hands-On ML with Scikit-Learn & TensorFlow (Géron)
+
+EXPERIENCE
+3+ years in Data Science and ML Engineering
+Experience with classification, regression, and neural network projects
+Strong foundation in MLOps and production deployment
