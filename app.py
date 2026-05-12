@@ -9,6 +9,9 @@ from dotenv import load_dotenv
 import os
 
 load_dotenv()
+# Handle Streamlit Cloud secrets
+if hasattr(st, 'secrets') and 'GROQ_API_KEY' in st.secrets:
+    os.environ["GROQ_API_KEY"] = st.secrets["GROQ_API_KEY"]
 
 st.set_page_config(page_title="Chat with Sahil's Portfolio", page_icon="🤖", layout="centered")
 st.title("🤖 Chat with Sahil's Portfolio")
